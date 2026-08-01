@@ -78,7 +78,7 @@ app.post("/notes" , function(req,res) {
     // Adding the note and user
     const note = req.body.note;
 
-    notes.push(note,username);
+    notes.push({note: note, username: username});
     res.json({
         message : "Done!"
     })
