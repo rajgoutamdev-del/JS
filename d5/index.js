@@ -65,7 +65,7 @@ app.post("/notes" , function(req,res) {
     }
 
     // Decoding the tokem
-    const decoded = jwt.verify(token,'goutamraj1834');
+    const decoded = jwt.verify(token,'goutamraj1834'); 
     const username = decoded.username;
 
     if(!username) {
