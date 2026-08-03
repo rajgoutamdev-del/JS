@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 
-mongoose.connect("mongodb+srv://rajgoutamdev_db_user:yjsCbkH0w2ufOaUB@cluster0.t50sr5x.mongodb.net/todo")
+mongoose.connect("mongodb+srv://<credentials>")
 
 const userSchema = new mongoose.Schema({
     username : String,
